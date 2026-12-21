@@ -7,7 +7,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "check": "astro check",
+    "check": "astro sync && tsc --noEmit --runExternalCode",
     "lint": "biome check .",
     "lint:fix": "biome check --write .",
     "format": "biome format --write ."
@@ -16,7 +16,7 @@
     "astro": "^7.0.0"
   },
   "devDependencies": {
-    "@astrojs/check": "0.9.12",
+    "@astrojs/ts-content-mapper": "0.2.1",
     "@biomejs/biome": "2.6.11",
     "@unocss/astro": "66.14.0",
     "@unocss/reset": "66.14.0",
