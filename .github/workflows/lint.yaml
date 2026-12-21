@@ -43,5 +43,5 @@ jobs:
       - name: Run Biome
         run: bun run lint
 
-      - name: Run Astro Check
+      - name: Run Type Check
         run: bun run check
